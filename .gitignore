@@ -1,0 +1,8 @@
+# Compiled Java
+*.class
+# macOS
+.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
